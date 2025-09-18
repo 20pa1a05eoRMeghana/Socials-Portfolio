@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meghana – Social Media Manager | Tech Creator & Startup Growth Expert</title>
+  <meta name="description" content="Social Media Manager specialising in YouTube, Instagram & LinkedIn growth for tech creators and startups. Proven results with Scaler & Swaroop Talks." />
+  <meta name="author" content="Meghana" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Meghana – Social Media Manager" />
+  <meta property="og:description" content="Tech creator & startup growth expert. YouTube • Instagram • LinkedIn." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0b0f; --card:#12121a; --soft:#1b1b27; --text:#eaeaf2; --muted:#a3a3b2; --brand:#7c5cff; --brand-2:#00e5a8;
+      --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(124,92,255,.18), transparent 60%),
+        radial-gradient(900px 500px at -10% 10%, rgba(0,229,168,.12), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .card{background:var(--card);border:1px solid #1e1e29;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .muted{color:var(--muted)}
+    h2{font-size:clamp(22px,3.2vw,32px);margin:0 0 12px}
+    section{padding:70px 0}
+
+    /* Nav */
+    .nav{position:sticky;top:0;z-index:50;background:rgba(11,11,15,.6);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid #1e1e29}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .brand .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+    .nav a.link{padding:8px 12px;border-radius:10px;color:var(--muted)}
+    .nav a.link:hover{background:var(--soft);color:var(--text)}
+
+    /* Hero */
+    .hero{
+      padding:90px 20px 40px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      min-height:100vh;
+    }
+    .hero > div{max-width:800px}
+    .kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(124,92,255,.15);color:#d8d3ff;font-size:13px;margin-bottom:10px}
+    .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0 0 10px}
+    .hero p{color:var(--muted);font-size:clamp(14px,2vw,17px)}
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 26px auto 0; /* top 26px, auto left/right */
+      max-width: 600px;
+    }
+    .stat{padding:14px;border-radius:14px;background:var(--card);text-align:center;border:1px solid #1e1e29}
+    .stat b{font-size:20px}
+
+    /* About */
+    #about{padding:60px 20px}
+    .about-grid{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:center}
+    .about-text h2{font-size:28px;margin-bottom:20px}
+    .about-text p{margin-bottom:16px;color:#ffffff;line-height:1.6}
+    .about-highlights ul{list-style:none;padding:0;margin:0}
+    .about-highlights li{margin-bottom:10px;font-size:16px;color:#f7f7f7}
+    .about-highlights li::before{content:"✔ ";color:#2870ce;font-weight:bold}
+
+    /* Work */
+    #work{padding:60px 20px;text-align:center}
+    .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:30px}
+    .work.card{background:#1e1e29;padding:3px 2px;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,.05);transition:transform .3s ease}
+    .work.card:hover{transform:translateY(-5px)}
+    .work.card .icon{font-size:32px;margin-bottom:15px}
+    .work.card h3{font-size:18px;font-weight:600;margin-bottom:12px}
+    .work.card p{color:#ffffff;font-size:15px;line-height:1.5}
+
+    /* Case Studies */
+    #case-studies{padding:60px 20px;text-align:center;background:#010101}
+    .case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px}
+    .case.card{background:#1e1e29;padding:10px 2px;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,.05);text-align:left;transition:transform .3s ease}
+    .case.card:hover{transform:translateY(-5px)}
+    .case.card .tag{display:inline-block;padding:6px 14px;font-size:14px;border-radius:20px;background:#eef2ff;color:#004aad;font-weight:600;margin-bottom:12px}
+    .case.card h3{font-size:18px;font-weight:600;margin-bottom:12px}
+    .case.card p{color:#d7d2d2;font-size:15px;line-height:1.6}
+    .case.card .result{background:#1e1e29;padding:14px;border-radius:8px;margin-top:15px}
+    .case.card .result strong{color:#ffffff;display:block;margin-bottom:6px}
+
+    /* Testimonials */
+    #testimonials .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .quote{padding:18px;position:relative}
+    .quote:before{content:"\201C";position:absolute;left:14px;top:-8px;font-size:58px;color:#3c3c53;opacity:.25}
+    .quote p{margin:10px 0 0}
+    .quote .who{display:flex;align-items:center;gap:12px;margin-top:14px}
+    .avatar{display:inline-block;width:48px;height:48px;border-radius:50%;background-size:cover;background-position:center}
+    .avatar-swaroop{background-image:url("https://yt3.googleusercontent.com/vHwkfKXT76Yp_aqJ21wBMqX2094mWUbXgUK48vT4qvKkxnEy_OWkYuROwrBqKBmEd8RN2GkK=s900-c-k-c0x00ffffff-no-rj")}
+    .avatar-scaler{background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnsIvvmWfjDM4h_JhvgMI_jEYtaVmjdXE7uA&s")}
+
+    /* Why Work */
+    #why-work{padding:60px 20px;text-align:center}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:40px}
+    .why.card{background:#1e1e29;padding:3px 2px;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,.05);text-align:left;transition:transform .3s ease}
+    .why.card:hover{transform:translateY(-5px)}
+    .why.card h3{font-size:18px;font-weight:600;margin-bottom:10px}
+    .why.card p{color:#ffffff;font-size:15px;line-height:1.5}
+
+    /* Contact (no form) */
+    #contact .contact{display:block}
+    .pill{display:inline-flex;gap:10px;align-items:center;padding:10px 12px;border:1px dashed #303045;border-radius:999px;color:#cfcfe3}
+
+    /* Footer */
+    footer{padding:40px 0;color:#9090a5;border-top:1px solid #1e1e29}
+
+    /* Responsive */
+    @media (max-width: 920px){
+      #testimonials .testi-grid{grid-template-columns:1fr 1fr}
+      .work-grid,.why-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 640px){
+      .stat-grid{grid-template-columns:1fr 1fr}
+      .work-grid,.why-grid,#testimonials .testi-grid{grid-template-columns:1fr}
+    }
+    /* Best Works (image gallery) */
+#best-works{padding:60px 20px;text-align:center}
+.best-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+  margin-top:28px;
+}
+.best-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  background:#111;
+  border:1px solid #1e1e29;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.best-card:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.best-card img{
+  width:100%; height:220px; object-fit:cover; display:block;
+  filter:saturate(1.05);
+}
+.best-meta{
+  position:absolute; left:0; right:0; bottom:0;
+  padding:12px 14px;
+  background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.65) 60%, rgba(0,0,0,.85) 100%);
+  color:#fff; text-align:left;
+}
+.best-title{font-size:15px;font-weight:600;margin:0}
+.best-sub{font-size:13px;color:#cfcfe3;margin-top:4px}
+
+/* Responsive */
+@media (max-width: 920px){ .best-grid{grid-template-columns:1fr 1fr} }
+@media (max-width: 640px){ .best-grid{grid-template-columns:1fr} .best-card img{height:200px} }
+
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container wrap">
+      <div class="brand"><span class="dot"></span> Meghana</div>
+      <div>
+        <a class="link" href="#work">Work</a>
+        <a class="link" href="#case-studies">Results</a>
+        <a class="link" href="#testimonials">Love</a>
+        <a class="link" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="container hero">
+    <div>
+      <span class="kicker">Tech Creator • Social Media Manager</span>
+      <h1>Scaling Tech Creators & Startups Through Smart Content Strategy</h1>
+      <p>Social Media Manager specializing in YouTube, Instagram, and LinkedIn growth for tech brands and creators. Let’s turn your channel into a growth engine.</p>
+      <div class="stat-grid">
+        <div class="stat card"><b>600K+</b><div class="muted">Audience managed</div></div>
+        <div class="stat card"><b>3x</b><div class="muted">Watch-time lift</div></div>
+        <div class="stat card"><b>100+</b><div class="muted">Videos</div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>Hi, I'm Meghna</h2>
+        <p>
+          I'm a results-driven Social Media Manager with extensive experience working
+          alongside top tech companies and renowned creators. My journey includes
+          strategic partnerships with <strong>Scaler</strong> and <strong>Swaroop Talks</strong>.
+        </p>
+        <p>
+          I adapt quickly to each creator's unique voice, ensuring content feels authentic
+          while achieving measurable growth. I understand tech-audience psychology and create
+          content that resonates and converts.
+        </p>
+      </div>
+      <div class="about-highlights">
+        <ul>
+          <li>Worked with Scaler</li>
+          <li>Managed Swaroop Talks growth</li>
+          <li>Expert in tech audience psychology</li>
+          <li>Adaptable to creator styles</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="container">
+      <h2>What I Do</h2>
+      <p class="muted">Services and expertise I bring to creators and brands.</p>
+      <div class="work-grid">
+        <article class="work card">
+          <div class="icon">👥</div>
+          <h3>Social Media Management</h3>
+          <p>Complete management of YouTube, Instagram, and LinkedIn presence with strategic content planning.</p>
+        </article>
+        <article class="work card">
+          <div class="icon">📅</div>
+          <h3>Content Strategy & Calendar Planning</h3>
+          <p>Strategic content calendars aligned with business goals and audience preferences.</p>
+        </article>
+        <article class="work card">
+          <div class="icon">✍️</div>
+          <h3>Scriptwriting & Hook Creation</h3>
+          <p>Compelling scripts and hooks that drive engagement and retention.</p>
+        </article>
+        <article class="work card">
+          <div class="icon">📊</div>
+          <h3>Team Coordination</h3>
+          <p>Seamless coordination with editors, designers, and freelancers for timely, consistent output.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <!-- BEST WORKS (Image → Document links) -->
+<section id="best-works">
+  <div class="container">
+    <h2>Best Works</h2>
+    <p class="muted">Click any thumbnail to open the detailed case document.</p>
+
+    <div class="best-grid">
+
+      <!-- Work 1 -->
+      <a class="best-card" href="https://drive.google.com/drive/folders/1OchUBvAaXhWstPa2RCg8gtKKfwLGFyS5?usp=sharing" target="_blank" rel="noopener">
+        <img src="https://yt3.googleusercontent.com/vHwkfKXT76Yp_aqJ21wBMqX2094mWUbXgUK48vT4qvKkxnEy_OWkYuROwrBqKBmEd8RN2GkK=s900-c-k-c0x00ffffff-no-rj" loading="lazy">
+        <div class="best-meta">
+          <p class="best-title">Swaroop Talks – Socials</p>
+          <p class="best-sub">LinkedIn + IG + Youtube + Strategy + scripts</p>
+        </div>
+      </a>
+
+      <!-- Work 2 -->
+      <a class="best-card" href="https://www.codewithswaroop.com/" target="_blank" rel="noopener">
+        <img src="https://play-lh.googleusercontent.com/IGO5Y8ULfRqeTspmXyW20v9gxzQNFXlImX50zs8mxSutwCTJQ9QMqUTpuYdyd45U0oM" loading="lazy">
+        <div class="best-meta">
+          <p class="best-title">Code With Swaroop - Content</p>
+          <p class="best-sub">Design + Courses + Quizzes</p>
+        </div>
+      </a>
+
+      <!-- Work 3 -->
+      <a class="best-card" href="https://mentiby.com/" target="_blank" rel="noopener">
+        <img src="https://media.licdn.com/dms/image/v2/D560BAQEdDXUwAZKsGg/company-logo_200_200/company-logo_200_200/0/1735565244488/menti_by_logo?e=2147483647&v=beta&t=ztcQqI81CS7jpNx9KGGVh4fda1PFHE2ExmwwNED-hZ8" loading="lazy">
+        <div class="best-meta">
+          <p class="best-title">MentiBy – Content </p>
+          <p class="best-sub">Design + Courses + Quizzes</p>
+        </div>
+      </a>
+
+      <!-- Work 4 -->
+      <a class="best-card" href="https://youtu.be/ngLtzi-KYEo?si=cZoJzB5dVMYWIhyw" target="_blank" rel="noopener">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnsIvvmWfjDM4h_JhvgMI_jEYtaVmjdXE7uA&s" loading="lazy">
+        <div class="best-meta">
+          <p class="best-title">Scaler – Socials</p>
+          <p class="best-sub">LinkedIn + IG + UGC Socials + Youtube</p>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <h2>What partners say</h2>
+      <div class="testi-grid">
+        <div class="quote card">
+          <p>“Meghana has been a game-changer for my social media growth strategy. She guided content direction that truly resonates with my tech audience.”</p>
+          <div class="who">
+            <!-- <span class="avatar avatar-swaroop"></span> -->
+            <div><b>Swaroop Talks</b><div class="muted">Socials</div></div>
+          </div>
+        </div>
+        <div class="quote card">
+          <p>“Her understanding of our brand voice and ability to adapt content for different platforms while maintaining authenticity is exceptional.”</p>
+          <div class="who">
+            <!-- <span class="avatar avatar-scaler"></span> -->
+            <div><b>Team Scaler</b><div class="muted">YouTube</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WORK WITH ME -->
+  <section id="why-work">
+    <div class="container">
+      <h2>Why Work With Me</h2>
+      <p class="muted">Here’s why creators and brands trust me with their content journey.</p>
+      <div class="why-grid">
+        <article class="why card">
+          <h3>Style Adaptability</h3>
+          <p>I match your brand voice across Reels, LinkedIn, and YouTube so it always feels authentically you.</p>
+        </article>
+        <article class="why card">
+          <h3>Tech & Startup Expertise</h3>
+          <p>I know what tech audiences seek and how to shape messages for impact.</p>
+        </article>
+        <article class="why card">
+          <h3>End-to-End Execution</h3>
+          <p>From strategy to scripts to posting and tracking—I handle the cycle so you can focus on the work.</p>
+        </article>
+        <article class="why card">
+          <h3>Proven Track Record</h3>
+          <p>Delivered measurable results for leading tech companies and creators.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (no form) -->
+  <section id="contact" style="text-align:center">
+    <div class="container contact">
+      <h2>Let’s grow your channels</h2>
+      <p class="muted">Reach out and I’ll reply with quick wins.</p>
+      <div class="card" style="padding:18px;margin-top:12px">
+        <div class="pill">📧 reddy.meghana0802@gmail.com • <br>📱 +91 81859 24767</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="text-align:right">© <span id="year"></span> Meghana.</div>
+  </footer>
+
+  <script>
+    // Smooth scroll for in-page links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id=a.getAttribute('href');
+        if(id.length>1){
+          e.preventDefault();
+          document.querySelector(id)?.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    });
+    // Year
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
